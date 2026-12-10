@@ -24,7 +24,7 @@ function StartPage() {
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 				className: "mt-3 text-muted",
-				children: "The Education Revolution Pocket Guide, Volume 26: Chickens, by Blue and the Awesome Dudes. Free to read. Nothing here is for sale."
+				children: "Blue and the Awesome Dudes Mini Field Guides, Volume 26: Chickens, by Blue and the Awesome Dudes. Free to read. Nothing here is for sale."
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("ol", {
 				className: "mt-6 list-decimal space-y-3 pl-5",

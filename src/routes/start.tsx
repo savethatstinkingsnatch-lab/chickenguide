@@ -23,7 +23,7 @@ function StartPage() {
       </p>
       <h1 className="mt-2 text-4xl">New to chickens?</h1>
       <p className="mt-3 text-muted">
-        The Education Revolution Pocket Guide, Volume 26: Chickens, by Blue and the Awesome Dudes.
+        Blue and the Awesome Dudes Mini Field Guides, Volume 26: Chickens, by Blue and the Awesome Dudes.
         Free to read. Nothing here is for sale.
       </p>
       <ol className="mt-6 list-decimal space-y-3 pl-5">

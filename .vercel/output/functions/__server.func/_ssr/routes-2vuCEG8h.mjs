@@ -170,7 +170,7 @@ function TodayPage() {
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "mt-3 max-w-xl text-lg",
-						children: "The Education Revolution Pocket Guide, Volume 26: Chickens"
+						children: "Blue and the Awesome Dudes Mini Field Guides, Volume 26: Chickens"
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "mt-1 text-sm text-muted",

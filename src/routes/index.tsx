@@ -42,7 +42,7 @@ function TodayPage() {
           </p>
           <h1 className="mt-2 text-4xl md:text-5xl">Henhouse</h1>
           <p className="mt-3 max-w-xl text-lg">
-            The Education Revolution Pocket Guide, Volume 26: Chickens
+            Blue and the Awesome Dudes Mini Field Guides, Volume 26: Chickens
           </p>
           <p className="mt-1 text-sm text-muted">by Blue and the Awesome Dudes</p>
           <p className="mt-3 max-w-xl text-lg text-muted">

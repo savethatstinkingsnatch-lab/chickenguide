@@ -130,8 +130,7 @@ export function Shell({ children }: { children: ReactNode }) {
         <footer className="mt-12 border-t border-line pt-4 text-sm text-muted">
           Husbandry for backyard flocks — not a diagnosis. Your ordinance, a poultry vet, and the
           state animal-health office outrank this guide. Blue and the Awesome Dudes are not
-          responsible for illness, injury, citations, or flock loss. Part of The Education
-          Revolution pocket guide series. Privacy: This guide does not collect your name, email, or
+          responsible for illness, injury, citations, or flock loss. Part of the Blue and the Awesome Dudes Mini Field Guides series. Privacy: This guide does not collect your name, email, or
           any personal information. Your flock notes are saved only on your own device.
         </footer>
       </div>
